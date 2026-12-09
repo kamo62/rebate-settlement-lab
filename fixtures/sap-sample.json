@@ -1,0 +1,5 @@
+{
+  "note": "Illustrative subsets of separate SAP response shapes; original synthetic records",
+  "condition_contract": {"value": [{"ConditionContract": "FIXTURE-A"}]},
+  "billing_items": {"d": {"results": [{"BillingDocument": "SALE-A", "BillingDocumentItem": "10", "NetAmount": "60000.00", "TransactionCurrency": "ZAR"}]}}
+}
